@@ -8,7 +8,7 @@
 ![IAM](https://img.shields.io/badge/IAM-Least%20Privilege-red)
 
 <p align="center">
-  <img src="assets/diagram-ecs.png" width="1300">
+  <img src="assets/ecs-diagram.png" width="1300">
 </p>
 
 ---
